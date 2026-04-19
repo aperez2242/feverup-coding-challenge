@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="wp-tests-bootstrap.php" colors="true" backupGlobals="false" verbose="true">
+    <testsuites>
+        <testsuite name="Pokemon Plugin Tests">
+            <directory suffix=".php">./tests</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
